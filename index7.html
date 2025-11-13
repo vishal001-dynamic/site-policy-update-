@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KnowxBox Policies - Collapsible Version</title>
+ <style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f9fc;
+    margin: 0;
+    padding: 0; /* ✅ CHANGED: Removed padding to let accordion touch screen edges */
+    color: #333;
+  }
+
+  h1 {
+    text-align: center;
+    color: #1e88e5;
+    margin:0s;
+    font-size: 1.8rem;
+  }
+
+ .accordion {
+  width: 90%; /* ✅ Still covers most of the screen width */
+  margin: 20px auto; /* ✅ CHANGED: Centers accordion horizontally and adds top/bottom spacing */
+  border-radius: 12px; /* ✅ Keeps smooth rounded corners */
+  box-shadow: none; /* ✅ Flat design look */
+  background: white;
+  overflow: hidden; /* ✅ Ensures content stays inside rounded edges */
+}
+
+
+  .accordion-item {
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .accordion-header {
+    background: #1e88e5;
+    color: white;
+    cursor: pointer;
+    padding: 9px 11px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+  }
+
+  .accordion-header:hover {
+    background: #1565c0;
+  }
+
+  .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    background: #fff;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+    padding: 0 24px;
+    line-height: 1.2;
+  }
+
+  .accordion-content.open {
+    padding: 20px 24px;
+  }
+
+  .accordion-content p {
+    margin: 0 0 10px;
+  }
+
+  .accordion-content.show {
+    max-height: 1000px; /* Large enough to show full text */
+  }
+
+  /* ✅ Responsive fine-tuning (for readability only) */
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    .accordion-header {
+      font-size: 16px;
+      padding: 16px 18px;
+    }
+
+    .accordion-content {
+      padding: 0 18px;
+      font-size: 15px;
+    }
+
+    .accordion-content.open {
+      padding: 16px 18px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    h1 {
+      font-size: 1.3rem;
+      margin: 16px 8px;
+    }
+
+    .accordion-header {
+      font-size: 15px;
+      padding: 14px 16px;
+    }
+
+    .accordion-content {
+      font-size: 14px;
+    }
+  }
+</style>
+
+
+</head>
+<body>
+  <h1>KnowxBox Policies</h1>
+  <div class="accordion" id="policyAccordion">
+    <div class="accordion-item">
+      <div class="accordion-header">Site Policy</div>
+      <div class="accordion-content">
+        <p>Welcome to KnowxBox, a platform offering soft skills and behavioral training micro-learning courses.</p>
+        <p><strong>1. Introduction:</strong> By accessing KnowxBox, you agree to comply with these terms.</p>
+        <p><strong>2. User Responsibilities:</strong> Accurate account info, confidentiality, no hacking or malware.</p>
+        <p><strong>3. Content Usage:</strong> Intellectual property of KnowxBox; personal learning license only.</p>
+        <p><strong>4. Privacy and Security:</strong> Data collected to enhance learning; marketing consent included.</p>
+        <p><strong>5. Payment and Refunds:</strong> Subscription-based access; refunds follow policy.</p>
+        <p><strong>6. Termination:</strong> Accounts may be suspended for violations.</p>
+        <p><strong>7. Updates:</strong> Users notified of major policy changes.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">Privacy Policy</div>
+      <div class="accordion-content">
+        <p>KnowxBox values your privacy.</p>
+        <p><strong>1. Information Collected:</strong> Personal details, usage data, and payment info.</p>
+        <p><strong>2. Use of Information:</strong> Platform improvement, personalized learning, marketing, and support.</p>
+        <p><strong>3. Data Sharing:</strong> Only with trusted partners or by law; no data sale.</p>
+        <p><strong>4. Security:</strong> Encryption and restricted access.</p>
+        <p><strong>5. User Rights:</strong> Access, correct, delete, or opt out of communications.</p>
+        <p><strong>6. Cookies:</strong> Used for functionality and analytics.</p>
+        <p><strong>7. Updates:</strong> Notified via email or platform.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">Terms and Conditions</div>
+      <div class="accordion-content">
+        <p><strong>1. Acceptance:</strong> Using KnowxBox means you accept these terms.</p>
+        <p><strong>2. User Accounts:</strong> Accurate info required; user responsible for activity.</p>
+        <p><strong>3. Use of Services:</strong> Limited license for learning; no copying or distribution.</p>
+        <p><strong>4. Payments and Refunds:</strong> Secure payments, refunds per policy.</p>
+        <p><strong>5. Privacy:</strong> As per Privacy Policy.</p>
+        <p><strong>6. Intellectual Property:</strong> All content belongs to KnowxBox.</p>
+        <p><strong>7. Liability:</strong> No responsibility for indirect damages.</p>
+        <p><strong>8. Updates:</strong> Continued use means acceptance of changes.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">Pricing Policy</div>
+      <div class="accordion-content">
+        <p><strong>1. Pricing Structure:</strong> Subscription, one-time payment, or free content.</p>
+        <p><strong>2. Payment Terms:</strong> Accepted via cards or banking; billed in advance.</p>
+        <p><strong>3. Refunds:</strong> As per refund policy.</p>
+        <p><strong>4. Pricing Changes:</strong> Notified to subscribers beforehand.</p>
+        <p><strong>5. Taxes:</strong> Additional taxes apply.</p>
+        <p><strong>6. Discounts:</strong> Limited-time offers only.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">End User License Agreement (EULA)</div>
+      <div class="accordion-content">
+        <p><strong>1. License:</strong> Limited, non-transferable for personal learning use.</p>
+        <p><strong>2. Restrictions:</strong> No copying, reverse-engineering, or sharing accounts.</p>
+        <p><strong>3. Intellectual Property:</strong> All materials are KnowxBox property.</p>
+        <p><strong>4. Obligations:</strong> Comply with Site Policy; maintain account security.</p>
+        <p><strong>5. Data:</strong> Governed by Privacy Policy; marketing consent implied.</p>
+        <p><strong>6. Termination:</strong> Access revoked on violations.</p>
+        <p><strong>7. Disclaimer:</strong> Provided 'as is'; limited liability.</p>
+        <p><strong>8. Governing Law:</strong> India; jurisdiction in specified city.</p>
+      </div>
+    </div>
+  </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const headers = document.querySelectorAll('.accordion-header');
+
+  // Try to open the element with id="page1", otherwise fall back to the first accordion-item
+  const defaultItem = document.querySelector('.accordion-item');
+
+  function openContent(content) {
+    content.classList.add('show', 'open');
+    // set explicit maxHeight for smooth transition
+    content.style.maxHeight = content.scrollHeight + 'px';
+  }
+
+  function closeContent(content) {
+    content.classList.remove('show', 'open');
+    // remove inline maxHeight to collapse
+    content.style.maxHeight = null;
+  }
+
+  // // Open default if found
+  if (defaultItem) {
+    const defaultContent = defaultItem.querySelector('.accordion-content');
+    if (defaultContent) openContent(defaultContent);
+  }
+
+  headers.forEach(header => {
+    header.addEventListener('click', () => {
+      // find the content related to this header
+      const content = header.nextElementSibling;
+      const isOpen = content.classList.contains('show');
+
+      // Close all contents
+      document.querySelectorAll('.accordion-content').forEach(c => {
+        if (c !== content) closeContent(c);
+      });
+
+       
+      if (!isOpen) {
+        openContent(content);
+      } else {
+        closeContent(content);
+      }
+    });
+  });
+
+  // OPTIONAL: on window resize, update maxHeight for open panels so they remain correct
+  window.addEventListener('resize', () => {
+    document.querySelectorAll('.accordion-content.show').forEach(c => {
+      c.style.maxHeight = c.scrollHeight + 'px';
+    });
+  });
+});
+</script>
+
+
+
+
+</body>
+</html>
